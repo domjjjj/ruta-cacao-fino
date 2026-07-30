@@ -1,10 +1,8 @@
 # Auditoría de riesgo del modelo financiero
 
-| Hallazgo | Agente/sección afectada | Estado | Justificación |
-|---|---|---|---|
-| El precio FOB de cacao fino de aroma y la tasa de crédito BanEcuador son supuestos, no datos verificados | Datos / Financiero | Aceptado con nota | Declarado explícitamente en data/diccionario_datos.md como "Verificar" |
-| El WACC de la opción de capital propio no incluye deuda (peso_deuda=0) | Financiero | Aceptado | Es correcto por definición: sin deuda, WACC = costo de patrimonio |
-| Los activos/patrimonio usados en DuPont y en razones de liquidez son estimaciones simplificadas (no un balance contable completo) | Financiero | Aceptado con nota | Declarado en el docstring de financial_model.py; es una limitación del proyecto ficticio a documentar en el informe |
-
-> Completar con hallazgos reales a medida que el agente de auditoría revise
-> el trabajo de los demás agentes durante el desarrollo.
+| Hallazgo | Estado | Justificación |
+|---|---|---|
+| El precio de cacao ($210/qq), la tasa de crédito BanEcuador (10.5%), la tasa libre de riesgo (4.5%), el beta sectorial (1.15) y el múltiplo EV/EBITDA (6.5x) fueron ingresados inicialmente como supuestos razonables, sin verificación | Corregido | Se buscaron fuentes reales (Anecacao/El Universo, BanEcuador, Investing.com, Damodaran/NYU Stern) y se actualizaron los cinco valores en el modelo antes de la entrega. El VAN pasó de $38,982 a $51,880 tras estas correcciones. |
+| El múltiplo EV/EBITDA y el beta sectorial de Damodaran corresponden a empresas públicas de países desarrollados, no a una microempresa ecuatoriana | Aceptado con nota | Es una limitación reconocida y declarada en el informe; no existe una base de datos pública de múltiplos para microempresas agroindustriales ecuatorianas específicamente. |
+| Los activos y el patrimonio usados en el sistema DuPont y en las razones de liquidez son estimaciones simplificadas sobre la inversión inicial, no un balance contable completo | Aceptado con nota | Declarado explícitamente en el modelo y en el informe como limitación, dado que Ruta del Cacao Fino es un emprendimiento ficticio sin estados financieros históricos. |
+| Función de cálculo de TIR (Newton-Raphson) | Corregido preventivamente | Durante el desarrollo del proyecto hermano "Ahorro Andino" se detectó que el método de Newton-Raphson para la TIR podía divergir con flujos de caja que tienen varios años negativos seguidos de años positivos. Aunque el flujo de Ruta del Cacao Fino no presentó ese problema, se aplicó preventivamente el mismo método más robusto (raíces de polinomio) en los tres proyectos para evitar el riesgo. |

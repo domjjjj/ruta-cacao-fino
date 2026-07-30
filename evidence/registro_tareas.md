@@ -2,13 +2,11 @@
 
 | Tarea | Agente responsable | Entradas | Producto esperado | Estado |
 |---|---|---|---|---|
-| Desglosar el desafío en tareas | Coordinador | AGENTS.md | Este registro | Completado |
-| Contexto macro y sectorial | Investigación económica | Fuentes públicas | Sección de contexto en el informe | Pendiente |
-| Diccionario de datos | Datos | Supuestos del modelo | data/diccionario_datos.md | Completado (borrador) |
-| Modelo financiero y ratios | Financiero | financials.json | Sección financiera del informe | Pendiente |
-| VAN/TIR/escenarios/sensibilidad | Ingeniería económica | financials.json | Tablas y recomendación de inversión | Pendiente |
-| Valoración DCF y múltiplos | Valoración | financials.json | Sección de valoración | Pendiente |
-| Auditoría de fórmulas y supuestos | Riesgo y auditoría | Todo lo anterior | evidence/auditoria.md | Pendiente |
-| Dashboard en Vercel | Visualización | financials.json | app/, despliegue público | Completado (versión inicial) |
-
-> Actualizar estados conforme avance el trabajo real con Claude Code.
+| Desglosar el desafío en tareas | Coordinador | Enunciado de la tarea | Plan de trabajo (esta conversación) | Completado |
+| Diseño del modelo financiero (flujo de caja, VAN, TIR, WACC) | Financiero / Ingeniería económica | Supuestos iniciales del emprendimiento | src/models/financial_model.py | Completado |
+| Verificación de datos de mercado | Datos | Supuestos iniciales (precio cacao, tasa BanEcuador, tasa libre de riesgo, beta, múltiplo) | Búsquedas web reales y actualización de supuestos en el modelo | Completado |
+| Cálculo de valoración (DCF y múltiplos) | Valoración | Flujo de caja libre, WACC, beta y múltiplo verificados | Sección de valoración del informe | Completado |
+| Auditoría de fórmulas y supuestos | Riesgo y auditoría | Modelo completo | Este archivo y auditoria.md | Completado |
+| Construcción del dashboard | Visualización | financials.json | app/, src/dashboard/, build verificado y desplegado en Vercel | Completado |
+| Redacción del informe técnico en formato APA | — | Resultados del modelo | Informe_Tecnico_Ruta_del_Cacao_Fino.docx | Completado |
+| Publicación en GitHub y Vercel | Coordinador / estudiante | Repositorio local | Repositorio público + dashboard público | Completado |

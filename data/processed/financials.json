@@ -1,0 +1,371 @@
+{
+  "meta": {
+    "proyecto": "Ruta del Cacao Fino",
+    "inspirado_en": "Modelo de cacao fino de aroma / comercio directo (referencia sectorial: Pacari)",
+    "nota": "Emprendimiento FICTICIO creado con fines académicos. Datos de mercado (tasas, precios FOB) son supuestos editables; deben contrastarse con fuentes reales (BCE, BanEcuador, Pro Ecuador) antes de citarlos como definitivos en el informe.",
+    "fecha_actualizacion": "2026-07-21"
+  },
+  "supuestos": {
+    "moneda": "USD",
+    "horizonte_anios": 5,
+    "inversion_inicial": {
+      "centro_acopio_y_planta_semindustrial": 45000,
+      "certificacion_organica_y_comercio_justo": 6000,
+      "infraestructura_turistica_ruta_vivencial": 18000,
+      "capital_de_trabajo_inicial": 12000,
+      "total": 81000
+    },
+    "ingresos": {
+      "tours_vivenciales": {
+        "anio1_visitantes": 600,
+        "crecimiento_anual": 0.15,
+        "precio_promedio": 28
+      },
+      "chocolate_artesanal_local": {
+        "anio1_kg": 1800,
+        "crecimiento_anual": 0.12,
+        "precio_kg": 14
+      },
+      "exportacion_grano_fino_aroma": {
+        "anio1_qq": 250,
+        "crecimiento_anual": 0.1,
+        "precio_qq_fob": 225
+      }
+    },
+    "costos": {
+      "costos_variables_pct_ingresos": 0.42,
+      "costos_fijos_anuales": 26000,
+      "crecimiento_costos_fijos": 0.05
+    },
+    "capital_de_trabajo_pct_ingresos_incremental": 0.08,
+    "depreciacion_anual": 6000,
+    "valor_residual_activos": 15000,
+    "impuesto_renta": 0.25,
+    "financiamiento": {
+      "opcion_a_credito_banecuador": {
+        "monto": 60000,
+        "tasa_nominal_anual": 0.0973,
+        "plazo_anios": 5
+      },
+      "opcion_b_capital_propio": {
+        "monto": 81000,
+        "tasa_nominal_anual": 0.0,
+        "plazo_anios": 0
+      },
+      "opcion_c_mixta": {
+        "deuda": 40000,
+        "tasa_nominal_anual": 0.105,
+        "plazo_anios": 5,
+        "capital_propio": 41000
+      }
+    },
+    "costo_patrimonio_capm": {
+      "tasa_libre_riesgo": 0.043,
+      "beta_sector_agroindustria": 0.61,
+      "prima_mercado": 0.065
+    },
+    "multiplos_comparables_ev_ebitda": 10.01,
+    "tasa_descuento_valor_terminal_g": 0.03
+  },
+  "flujo_de_ingresos": [
+    {
+      "anio": 1,
+      "tours": 16800.0,
+      "chocolate": 25200.0,
+      "exportacion": 56250.0,
+      "total": 98250.0
+    },
+    {
+      "anio": 2,
+      "tours": 19320.0,
+      "chocolate": 28224.0,
+      "exportacion": 61875.0,
+      "total": 109419.0
+    },
+    {
+      "anio": 3,
+      "tours": 22218.0,
+      "chocolate": 31610.88,
+      "exportacion": 68062.5,
+      "total": 121891.38
+    },
+    {
+      "anio": 4,
+      "tours": 25550.7,
+      "chocolate": 35404.19,
+      "exportacion": 74868.75,
+      "total": 135823.64
+    },
+    {
+      "anio": 5,
+      "tours": 29383.3,
+      "chocolate": 39652.69,
+      "exportacion": 82355.63,
+      "total": 151391.62
+    }
+  ],
+  "flujo_de_caja_libre": [
+    {
+      "anio": 1,
+      "ingresos": 98250.0,
+      "costos_variables": 41265.0,
+      "costos_fijos": 26000.0,
+      "ebitda": 30985.0,
+      "depreciacion": 6000,
+      "ebit": 24985.0,
+      "impuestos": 6246.25,
+      "utilidad_neta": 18738.75,
+      "variacion_capital_trabajo": 7860.0,
+      "flujo_caja_libre": 16878.75
+    },
+    {
+      "anio": 2,
+      "ingresos": 109419.0,
+      "costos_variables": 45955.98,
+      "costos_fijos": 27300.0,
+      "ebitda": 36163.02,
+      "depreciacion": 6000,
+      "ebit": 30163.02,
+      "impuestos": 7540.76,
+      "utilidad_neta": 22622.27,
+      "variacion_capital_trabajo": 893.52,
+      "flujo_caja_libre": 27728.75
+    },
+    {
+      "anio": 3,
+      "ingresos": 121891.38,
+      "costos_variables": 51194.38,
+      "costos_fijos": 28665.0,
+      "ebitda": 42032.0,
+      "depreciacion": 6000,
+      "ebit": 36032.0,
+      "impuestos": 9008.0,
+      "utilidad_neta": 27024.0,
+      "variacion_capital_trabajo": 997.79,
+      "flujo_caja_libre": 32026.21
+    },
+    {
+      "anio": 4,
+      "ingresos": 135823.64,
+      "costos_variables": 57045.93,
+      "costos_fijos": 30098.25,
+      "ebitda": 48679.46,
+      "depreciacion": 6000,
+      "ebit": 42679.46,
+      "impuestos": 10669.87,
+      "utilidad_neta": 32009.6,
+      "variacion_capital_trabajo": 1114.58,
+      "flujo_caja_libre": 36895.02
+    },
+    {
+      "anio": 5,
+      "ingresos": 151391.62,
+      "costos_variables": 63584.48,
+      "costos_fijos": 31603.16,
+      "ebitda": 56203.98,
+      "depreciacion": 6000,
+      "ebit": 50203.98,
+      "impuestos": 12550.99,
+      "utilidad_neta": 37652.98,
+      "variacion_capital_trabajo": 1245.44,
+      "flujo_caja_libre": 57407.54
+    }
+  ],
+  "inversion_inicial_total": 81000,
+  "opciones_financiamiento": {
+    "opcion_a_credito_banecuador": {
+      "wacc": {
+        "wacc": 0.0755,
+        "ke": 0.0827,
+        "kd_after_tax": 0.073,
+        "peso_deuda": 0.7407,
+        "peso_patrimonio": 0.2593
+      },
+      "van": 51880.57,
+      "tir_pct": 25.28,
+      "periodo_recuperacion_anios": 3.12,
+      "periodo_recuperacion_descontado_anios": 3.57,
+      "relacion_beneficio_costo": 1.641,
+      "flujo_caja_libre_serie": [
+        -81000,
+        16878.75,
+        27728.75,
+        32026.21,
+        36895.02,
+        57407.54
+      ]
+    },
+    "opcion_b_capital_propio": {
+      "wacc": {
+        "wacc": 0.0827,
+        "ke": 0.0827,
+        "kd_after_tax": 0.0,
+        "peso_deuda": 0.0,
+        "peso_patrimonio": 1.0
+      },
+      "van": 48913.03,
+      "tir_pct": 25.28,
+      "periodo_recuperacion_anios": 3.12,
+      "periodo_recuperacion_descontado_anios": 3.62,
+      "relacion_beneficio_costo": 1.604,
+      "flujo_caja_libre_serie": [
+        -81000,
+        16878.75,
+        27728.75,
+        32026.21,
+        36895.02,
+        57407.54
+      ]
+    },
+    "opcion_c_mixta": {
+      "wacc": {
+        "wacc": 0.0807,
+        "ke": 0.0827,
+        "kd_after_tax": 0.0788,
+        "peso_deuda": 0.4938,
+        "peso_patrimonio": 0.5062
+      },
+      "van": 49727.55,
+      "tir_pct": 25.28,
+      "periodo_recuperacion_anios": 3.12,
+      "periodo_recuperacion_descontado_anios": 3.6,
+      "relacion_beneficio_costo": 1.614,
+      "flujo_caja_libre_serie": [
+        -81000,
+        16878.75,
+        27728.75,
+        32026.21,
+        36895.02,
+        57407.54
+      ]
+    }
+  },
+  "opcion_recomendada_preliminar": "opcion_a_credito_banecuador",
+  "escenarios": {
+    "pesimista": {
+      "van": -4687.19,
+      "tir_pct": 5.79,
+      "flujo_neto_total": 99691.5
+    },
+    "base": {
+      "van": 51880.57,
+      "tir_pct": 25.28,
+      "flujo_neto_total": 170936.27
+    },
+    "optimista": {
+      "van": 115265.67,
+      "tir_pct": 44.21,
+      "flujo_neto_total": 250907.65
+    }
+  },
+  "sensibilidad_precio_ventas": [
+    {
+      "variacion_pct": -15.0,
+      "van": 16735.54,
+      "tir_pct": 13.61,
+      "flujo_neto_total": 126525.72
+    },
+    {
+      "variacion_pct": -10.0,
+      "van": 28265.56,
+      "tir_pct": 17.57,
+      "flujo_neto_total": 141094.61
+    },
+    {
+      "variacion_pct": -5.0,
+      "van": 39980.57,
+      "tir_pct": 21.46,
+      "flujo_neto_total": 155898.13
+    },
+    {
+      "variacion_pct": 0,
+      "van": 51880.57,
+      "tir_pct": 25.28,
+      "flujo_neto_total": 170936.27
+    },
+    {
+      "variacion_pct": 5.0,
+      "van": 63965.54,
+      "tir_pct": 29.05,
+      "flujo_neto_total": 186209.01
+    },
+    {
+      "variacion_pct": 10.0,
+      "van": 76235.51,
+      "tir_pct": 32.78,
+      "flujo_neto_total": 201716.38
+    },
+    {
+      "variacion_pct": 15.0,
+      "van": 88690.44,
+      "tir_pct": 36.46,
+      "flujo_neto_total": 217458.33
+    }
+  ],
+  "sensibilidad_costos": [
+    {
+      "variacion_pct": -10.0,
+      "van": 75981.89,
+      "tir_pct": 32.9,
+      "flujo_neto_total": 201139.67
+    },
+    {
+      "variacion_pct": -5.0,
+      "van": 63931.23,
+      "tir_pct": 29.13,
+      "flujo_neto_total": 186037.97
+    },
+    {
+      "variacion_pct": 0,
+      "van": 51880.57,
+      "tir_pct": 25.28,
+      "flujo_neto_total": 170936.27
+    },
+    {
+      "variacion_pct": 5.0,
+      "van": 39829.9,
+      "tir_pct": 21.35,
+      "flujo_neto_total": 155834.56
+    },
+    {
+      "variacion_pct": 10.0,
+      "van": 27779.24,
+      "tir_pct": 17.32,
+      "flujo_neto_total": 140732.85
+    },
+    {
+      "variacion_pct": 15.0,
+      "van": 15728.57,
+      "tir_pct": 13.18,
+      "flujo_neto_total": 125631.14
+    }
+  ],
+  "punto_equilibrio_ingresos_anuales": 54488.21,
+  "razones_financieras": {
+    "dupont": {
+      "margen_neto": 0.2487,
+      "rotacion_activos": 2.0767,
+      "multiplicador_capital": 1.6364,
+      "roe": 0.8452,
+      "roa": 0.5165
+    },
+    "liquidez_endeudamiento": {
+      "razon_corriente": 1.99,
+      "endeudamiento_total": 0.3501,
+      "cobertura_intereses": 8.6
+    }
+  },
+  "valoracion": {
+    "flujo_caja_descontado": {
+      "van_flujos_explicitos": 132880.57,
+      "valor_terminal": 1299555.3,
+      "vp_valor_terminal": 903114.24,
+      "valor_empresa_dcf": 1035994.81
+    },
+    "multiplos_comparables": {
+      "ebitda_referencia": 52441.72,
+      "multiplo_ev_ebitda": 10.01,
+      "valor_empresa_multiplos": 524941.62
+    }
+  }
+}
